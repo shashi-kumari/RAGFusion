@@ -1,0 +1,14 @@
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+sentence-transformers==3.0.1
+faiss-cpu==1.8.0.post1
+rank-bm25==0.2.2
+PyMuPDF==1.24.10
+python-docx==1.1.2
+pydantic==2.9.2
+pydantic-settings==2.5.2
+loguru==0.7.2
+pytest==8.3.3
+python-dotenv==1.0.1
+python-multipart==0.0.9
+numpy==1.26.4
